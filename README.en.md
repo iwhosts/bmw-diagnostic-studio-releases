@@ -1,6 +1,6 @@
 <div align="center">
 
-# BMW Diagnostic Studio
+<img src="assets/logo.svg" alt="BMW Diagnostic Studio" width="680">
 
 **Independent, modern diagnostic software for BMW E-series vehicles.**
 
@@ -61,6 +61,10 @@ For experimental testing on a real vehicle:
 4. Start the vehicle test. An unambiguous VIN match to a supported profile unlocks the vehicle-specific menus.
 
 A failed read does not prove that an ECU is defective. Do not use the test while driving.
+
+## Vehicle identification (0.5.0+)
+
+After detection of a unique FTDI USB candidate, the user can approve an experimental VIN read. Vehicle overview shows the response source, local type-code match, engine, power and catalogue production period. Exact vehicle production date and odometer reading are not available in real mode yet. VIN decoding is also available offline, and identification can be exported as JSON. The expanded 13-code E83 catalogue does not imply full hardware support.
 
 ## Features
 
