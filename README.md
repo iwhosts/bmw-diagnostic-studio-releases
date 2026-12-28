@@ -1,6 +1,6 @@
 <div align="center">
 
-# BMW Diagnostic Studio
+<img src="assets/logo.svg" alt="BMW Diagnostic Studio" width="680">
 
 **Független, modern diagnosztikai alkalmazás BMW E-szériás járművekhez.**
 
@@ -61,6 +61,10 @@ Valódi autós kutatási teszthez:
 4. Indítsd el a járműtesztet. Sikeres, egyértelmű VIN-azonosítás esetén megjelennek a támogatott jármű menüi.
 
 A sikertelen olvasás nem jelenti automatikusan, hogy az ECU hibás. A tesztet ne használd vezetés közben.
+
+## Járműazonosítás (0.5.0-tól)
+
+Az egyértelmű FTDI USB-interfész keresése után jóváhagyással indulhat a kísérleti VIN-olvasás. A járműáttekintő az ECU-válasz forrását, a helyi típuskód-egyezést, a motort, a teljesítményt és a típuskód gyártási időszakát jelzi. A konkrét gyártási dátum és kilométeróra-állás valós módban még nem elérhető. A VIN kézzel, offline is dekódolható; az azonosítás JSON-formátumban menthető. A kibővített 13 típuskódos E83 adatbázis nem jelent teljes körű járműkommunikációs támogatást.
 
 ## Funkciók
 
