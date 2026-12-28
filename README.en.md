@@ -11,7 +11,7 @@
 
 [Magyar](README.md) · **English**
 
-[**↓ Download Windows client**](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases/latest/download/BMWDiagnosticStudio-client.zip) · [Releases](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases) · [Installation](#installation) · [Features](#features) · [Support](#support)
+[**↓ Download Windows installer (0.4.2+)**](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases) · [Releases](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases) · [Installation](#installation) · [Features](#features) · [Support](#support)
 
 </div>
 
@@ -32,34 +32,20 @@ It **does not require INPA, ISTA, EDIABAS or proprietary BMW diagnostic data fil
 
 ### 1. Download
 
-Open the [Releases page](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases) and choose the latest published stable release.
+Open [Releases](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases) and look for `BMWDiagnosticStudio-Setup.exe` under **Assets** of a published release version 0.4.2 or newer. If the new release is still building, wait for publication.
 
-Under **Assets**, download (or use the direct download link above):
+### 2. Install
 
-`BMWDiagnosticStudio-client.zip`
+Run Setup.exe and follow the installation wizard. The desktop shortcut is optional. The program installs per user to `%LOCALAPPDATA%\\Programs\\BMW Diagnostic Studio`. No Python installation, GitHub account or administrator privileges are required.
 
-This is the complete Windows client package. The `app.zip` and `manifest.json` files are intended for the updater; new users do not need to download them separately. GitHub's automatically generated *Source code* ZIP is not an installer.
+### 3. Launch and uninstall
 
-The first Windows package (0.2.0) has been successfully built, tested, signed and published. Real vehicle testing and end-to-end update validation are still in progress.
+Launch BMW Diagnostic Studio from the Start menu. Remove it using **Windows Settings → Apps → Installed apps**. Logs saved outside the installation folders are retained.
 
-### 2. Extract
-
-Extract the entire ZIP into a writable folder. For example:
-
-```text
-%LOCALAPPDATA%\BMWDiagnosticStudio
-```
-
-Do not run the application directly from the ZIP or move individual files out of the extracted folder structure.
-
-### 3. Launch
-
-Run **start.bat** from the extracted folder. It opens the graphical launcher and starts the diagnostic application.
-
-The distributed Windows client does not require a separate Python installation, a GitHub account or signing keys. The current package is a portable ZIP, not a setup wizard.
+The `BMWDiagnosticStudio-client.zip` remains an optional portable package: extract and run start.bat. The app.zip and manifest.json are updater assets, not installers.
 
 > [!NOTE]
-> Update releases are digitally signed, but this is not the same as Microsoft Authenticode executable signing. Windows may display an unknown-publisher warning. Only use packages obtained from this repository and do not disable Windows security protections.
+> Application updates are verified using Ed25519 signatures, but Setup.exe is not yet Authenticode signed; Windows may report an unknown publisher. Only download from this project's releases and do not disable Windows security.
 
 ### 4. First use
 
@@ -108,7 +94,7 @@ The map depicts a documented E83-family network, not the physically measured wir
 | | |
 | :--- | :--- |
 | Operating system | Windows 11, x64 |
-| Installation | Extract complete ZIP; use a writable user folder |
+| Installation | Setup.exe (0.4.2+); optional portable ZIP |
 | Diagnostic interface | Compatible FTDI K+DCAN cable in K-Line mode; separate driver may be required |
 | Internet | Downloads and updates; not required for simulation |
 | Vehicle | Initial research profile: BMW E83 X3 3.0d |
@@ -137,7 +123,7 @@ Useful details:
 
 <div align="center">
 
-[**↓ Download Windows client**](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases/latest/download/BMWDiagnosticStudio-client.zip) · [Magyar változat](README.md)
+[**↓ Download Windows installer (0.4.2+)**](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases) · [Magyar változat](README.md)
 
 Independent development · Not an official BMW AG product or dealership diagnostic system.  
 BMW is referenced solely to identify the intended vehicle compatibility.
