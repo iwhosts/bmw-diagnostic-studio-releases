@@ -11,7 +11,7 @@
 
 **Magyar** · [English](README.en.md)
 
-[**↓ Windows-kliens letöltése**](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases/latest/download/BMWDiagnosticStudio-client.zip) · [Kiadások](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases) · [Telepítés](#telepítés) · [Funkciók](#funkciók) · [Segítség](#segítség)
+[**↓ Windows-telepítő letöltése (0.4.2-től)**](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases) · [Kiadások](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases) · [Telepítés](#telepítés) · [Funkciók](#funkciók) · [Segítség](#segítség)
 
 </div>
 
@@ -32,34 +32,20 @@ A program **nem igényel telepített INPA-t, ISTA-t, EDIABAS-t vagy gyári BMW a
 
 ### 1. Letöltés
 
-Nyisd meg a [Releases / Kiadások](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases) oldalt, és válaszd ki a legújabb közzétett stabil kiadást.
+A [Kiadások](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases) oldalon a 0.4.2-es vagy újabb közzétett kiadás **Assets** részében keresd a `BMWDiagnosticStudio-Setup.exe` fájlt. Ha az újabb kiadás még épül, várd meg a közzétételt.
 
-Az **Assets** részből ezt a fájlt töltsd le (vagy használd a fenti közvetlen letöltési linket):
+### 2. Telepítés
 
-`BMWDiagnosticStudio-client.zip`
+Futtasd a Setup.exe-t, folytasd a telepítővarázslóban és igény szerint válaszd az asztali parancsikont. A program felhasználónként települ a `%LOCALAPPDATA%\\Programs\\BMW Diagnostic Studio` mappába. Nem szükséges Python, GitHub-fiók vagy rendszergazdai jogosultság.
 
-Ez a teljes Windows-klienscsomag. Az `app.zip` és a `manifest.json` fájlok a frissítőhöz készültek; új felhasználóként nem kell külön letöltened őket. A GitHub automatikus *Source code* ZIP-je sem telepítő.
+### 3. Indítás és eltávolítás
 
-Az első Windows-csomag (0.2.0) fordítása, tesztelése, aláírása és publikálása sikeres volt. A valódi autós és a végponttól végpontig tartó frissítési teszt még folyamatban van.
+A Start menüből indítsd a BMW Diagnostic Studio programot. Az eltávolítást a Windows **Beállítások → Alkalmazások → Telepített alkalmazások** menüjében indíthatod. A külső helyre mentett naplók megmaradnak.
 
-### 2. Kicsomagolás
-
-Csomagold ki a teljes ZIP-fájlt egy írható mappába. Például:
-
-```text
-%LOCALAPPDATA%\BMWDiagnosticStudio
-```
-
-Ne futtasd közvetlenül a ZIP-ből, és ne mozgass külön fájlokat a csomag mappái közül.
-
-### 3. Indítás
-
-A kicsomagolt mappában indítsd el a **start.bat** fájlt. Ez elindítja a grafikus frissítőt és a diagnosztikai alkalmazást.
-
-A kiadott Windows-klienshez nem szükséges külön Python, GitHub-fiók vagy aláírókulcs. A jelenlegi csomag hordozható ZIP, nem telepítővarázsló.
+A `BMWDiagnosticStudio-client.zip` opcionális hordozható változat: kicsomagolás után a start.bat indítja. Az app.zip és a manifest.json az automatikus frissítőhöz tartozik, nem telepítő.
 
 > [!NOTE]
-> A frissítőkiadások digitálisan aláírtak, de ez nem azonos a Microsoft Authenticode EXE-aláírással. A Windows jelezhet ismeretlen kiadót. Csak az innen származó csomagot használd, és ne kapcsold ki a Windows védelmét.
+> Az alkalmazásfrissítések Ed25519-aláírással ellenőrzöttek, de a Setup.exe még nem Authenticode-aláírt; a Windows ismeretlen kiadót jelezhet. Csak a hivatalos projektkiadást használd, ne kapcsold ki a Windows védelmét.
 
 ### 4. Első használat
 
@@ -108,7 +94,7 @@ A térkép az E83 család dokumentált hálózatát ábrázolja, nem egy konkré
 | | |
 | :--- | :--- |
 | Operációs rendszer | Windows 11, x64 |
-| Telepítési mód | Teljes ZIP kicsomagolása; felhasználói írható mappa |
+| Telepítési mód | Setup.exe (0.4.2-től); alternatívaként hordozható ZIP |
 | Diagnosztikai interfész | Kompatibilis FTDI K+DCAN kábel K-Line módban; külön illesztőprogram szükséges lehet |
 | Internet | Letöltéshez és frissítésekhez; szimulációhoz nem szükséges |
 | Jármű | Első kutatási profil: BMW E83 X3 3.0d |
@@ -137,7 +123,7 @@ Hasznos adatok:
 
 <div align="center">
 
-[**↓ Windows-kliens letöltése**](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases/latest/download/BMWDiagnosticStudio-client.zip) · [English version](README.en.md)
+[**↓ Windows-telepítő letöltése (0.4.2-től)**](https://github.com/iwhosts/bmw-diagnostic-studio-releases/releases) · [English version](README.en.md)
 
 Független fejlesztés · Nem a BMW AG hivatalos terméke vagy márkaszervizi rendszere.  
 A BMW megnevezés a kompatibilitás céljának azonosítására szolgál.
